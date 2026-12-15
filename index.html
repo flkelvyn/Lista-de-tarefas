@@ -1,11 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Lista de tarefas</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <main class="cartao">
+        <h1>Minha lista de tarefas</h1>
+        <form id="formulario-tarefa">
+            <label class="sr-only" for="campo-tarefa">Nova tarefa</label>
+            <input id="campo-tarefa" type="text" placeholder="Escreva uma tarefa" autocomplete="off">
+            <button type="submit">Adicionar</button>
+        </form>
+        <ul id="lista-tarefas" aria-live="polite"></ul>
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>
